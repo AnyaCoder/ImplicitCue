@@ -1,0 +1,45 @@
+# Python caches and local tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Frontend dependencies and build outputs
+node_modules/
+frontend/**/node_modules/
+frontend/**/dist/
+frontend/**/.vite/
+*.tsbuildinfo
+
+# Research data, generated artifacts, and large local assets
+datasets/
+outputs/
+models/
+checkpoints/
+wandb/
+debug/
+*.log
+*.pdf
+
+# Local editor and agent configuration
+.agents/
+.claude/
+.codex/
+.impeccable/
+.vscode/
+
+# OS metadata
+.DS_Store
+Thumbs.db

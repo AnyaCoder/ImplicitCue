@@ -1,0 +1,22 @@
+name: implicitcue
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - huggingface_hub
+      - pillow
+      - torch==2.8.0+cu128
+      - torchvision==0.23.0+cu128
+      - torchaudio==2.8.0+cu128
+      - git+https://github.com/huggingface/diffusers.git
+      - transformers
+      - accelerate
+      - safetensors
+      - sentencepiece
+      - protobuf
+      - fastapi
+      - uvicorn
+      - requests
